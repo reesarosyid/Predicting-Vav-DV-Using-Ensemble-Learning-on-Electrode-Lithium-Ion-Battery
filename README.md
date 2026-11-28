@@ -66,7 +66,7 @@ For a pair with working ion of valence *q* inserted from *x‚ÇÅ* (charged) to *x‚
 
 ## Modelling
 
-Each notebook covers EDA, preprocessing, model training (Random Forest, XGBoost, LightGBM, CatBoost) with 10-fold cross-validation and grid search, test-set evaluation, SHAP analysis, partial dependence plots and an applicability domain analysis (k-nearest neighbours).
+Each notebook covers EDA, preprocessing, model training (Random Forest, XGBoost, LightGBM, CatBoost) with 10-fold cross-validation and grid search, test-set evaluation, SHAP analysis, partial dependence plots and an applicability domain analysis (Williams plot).
 
 The notebooks read `../Dataset/Dataset_Li.csv`. Set `DATA_PATH` in the *Config* cell to your own dataset location.
 
